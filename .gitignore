@@ -1,0 +1,267 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Eclipse
+.classpath
+.project
+.settings/
+.buildpath
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+!**/src/main/**/resources/**
+!**/src/main/**/webapp/**
+!**/src/test/**/resources/**
+!**/src/test/**/webapp/**
+
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# A .gitignore file for a Spring Boot project
+# based on https://github.com/github/gitignore/blob/main/Java.gitignore
+
+### Java ###
+*.class
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Javadoc
+/doc/
+
+# Maven
+/target/
+/pom.xml.tag
+/pom.xml.releaseBackup
+/pom.xml.versionsBackup
+/pom.xml.next
+/release.properties
+/release-versions.properties
+/buildNumber.properties
+
+# Gradle
+.gradle/
+/build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.cachedir/
+/nbproject/cef.mf
+/nbproject/private/
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# STS (Spring Tool Suite)
+.sts4-cache/
+
+# Annotation processing
+.apt_generated/
+.factorypath
+
+# Mac OS X
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Linux
+*.swp
+
+# Docker
+Dockerfile.bak
+
+# Spring Boot specific
+/target/
+!**/src/main/**/resources/**
+!**/src/main/**/webapp/**
+!**/src/test/**/resources/**
+!**/src/test/**/webapp/**
+
+# IDE specific
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# A .gitignore file for a Spring Boot project
+# based on https://github.com/github/gitignore/blob/main/Java.gitignore
+
+### Java ###
+*.class
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Javadoc
+/doc/
+
+# Maven
+/target/
+/pom.xml.tag
+/pom.xml.releaseBackup
+/pom.xml.versionsBackup
+/pom.xml.next
+/release.properties
+/release-versions.properties
+/buildNumber.properties
+
+# Gradle
+.gradle/
+/build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.cachedir/
+/nbproject/cef.mf
+/nbproject/private/
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# STS (Spring Tool Suite)
+.sts4-cache/
+
+# Annotation processing
+.apt_generated/
+.factorypath
+
+# Mac OS X
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Linux
+*.swp
+
+# Docker
+Dockerfile.bak
+
+# Spring Boot specific
+/target/
+!**/src/main/**/resources/**
+!**/src/main/**/webapp/**
+!**/src/test/**/resources/**
+!**/src/test/**/webapp/**
+
+# IDE specific
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle Wrapper
+!gradle/wrapper/gradle-wrapper.jar
